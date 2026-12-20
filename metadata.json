@@ -1,0 +1,6 @@
+{
+  "name": "ShipShield",
+  "description": "AI-powered software release intelligence and risk management for Atlassian Forge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
